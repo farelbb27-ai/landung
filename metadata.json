@@ -1,0 +1,6 @@
+{
+  "name": "Telaah Dokumen Perencanaan Pembelajaran Mendalam 2026 — SMP Negeri 1 Cilacap",
+  "description": "Aplikasi evaluasi, penilaian otomatis berbasis AI, dan pendampingan dokumen RPP/Modul Ajar Pembelajaran Mendalam Tahun 2026 untuk Guru dan Pengawas Sekolah SMP Negeri 1 Cilacap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
